@@ -8,4 +8,10 @@
 `folium.Marker([51.5079, 0.0877], popup='London Bridge').add_to(map_hooray)`
 
 
-3. Change with time
+3. Heatmaps
+
+`from folium import plugins`
+
+`from folium.plugins import HeatMap`
+
+4. Change with time
