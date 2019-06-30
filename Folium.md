@@ -14,4 +14,6 @@
 
 `from folium.plugins import HeatMap`
 
+![Final folium heat map with marker](https://github.com/dearleiii/data_science_101/blob/master/predict_house_value/figures/heat_folium.png)
+
 4. Change with time
