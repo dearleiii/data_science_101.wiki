@@ -6,6 +6,14 @@ Finally, binning allows easy identification of outliers, invalid and missing val
 * Histograms 
 
 
-[https://medium.com/@peterflom/why-binning-continuous-data-is-almost-always-a-mistake-ad0b3a1d141f](Substantive problems)
+[Substantive problems](https://medium.com/@peterflom/why-binning-continuous-data-is-almost-always-a-mistake-ad0b3a1d141f)
 
-Something huge happens at the cutoff. E.g., 
+Something huge happens at the cutoff. E.g., using a cutoff of 2.5 kg. a baby of 2.49 kg is treated as being very different than one of 2.51 kg. People range on along a continuum. Treatment also varies. 
+
+Statistical problems
+
+* Univariate description
+* Regression and prediction
+
+
+Exceptions
