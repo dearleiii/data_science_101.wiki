@@ -20,7 +20,9 @@ X
 Y
 is defined as
 
+![](https://github.com/dearleiii/data_science_101/blob/master/predict_house_value/figures/corr_eq2.png)
 
+![](https://github.com/dearleiii/data_science_101/blob/master/predict_house_value/figures/corr_eq1.png)
 
 
 `df.corr(method ='pearson') `
