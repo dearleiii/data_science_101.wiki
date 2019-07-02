@@ -5,6 +5,10 @@ The goal is to identify relevant variables and terms that you are likely to incl
 
 ## Type of data a model can handle
 
-SVM: Set up dummy variables -> One hot encoding 
+SVM: 
+
+- Ordinal features 
+
+- Nominal features: Set up dummy variables -> One hot encoding 
 
 [One hot encoding ](https://www.quora.com/How-can-l-apply-an-SVM-for-categorical-data)
