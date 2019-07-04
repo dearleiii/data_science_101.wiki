@@ -25,3 +25,21 @@ Concepts in testing:
 
 
 ### Which error would you say is more serious?
+
+### Q & A
+
+* “Can you provide examples of situations when a false positive has a better outcome than a false negative?” (and vice versa)
+
+When you take a pregnancy test, you are asking: “Am I pregnant?”
+In hypothesis testing, however, you have your null hypothesis:
+“I am not pregnant”
+Rejecting the hypothesis gives you a ‘+’ Congratulations! You are pregnant!
+Accepting the hypothesis gives you a ‘–‘ Sorry, better luck next time!
+
+Biology determines this one, so no switching I’m afraid. Although tests can malfunction, and false positives do occur; In this case, a false positive would be that little ‘+’ when you are, in fact not pregnant. A false negative, of course, would be the ‘­–‘ when you’ve got a little baby growing inside you.
+This is a good example because the better situation is entirely dependent on your situation!
+
+Here is a more clear-cut example.
+Imagine a patient taking an HIV test.
+The null hypothesis is:
+“The patient doesn’t have the HIV virus.”
