@@ -8,14 +8,12 @@ False positives and false negatives, technically referred to as type I error and
 
 The null hypothesis is the one to be tested and the alternative is everything else.
 
-The concept of the null hypothesis is similar to: innocent until proven guilty. 
+The concept of the null hypothesis is similar to: innocent until proven guilty. Therefore, the null hypothesis is the present state of affairs, while the alternative is our personal opinion.
 
 In data-driven decision-making, it consists of the following steps:
 
-1. First, we must formulate a hypothesis.
-2. After doing that, we have to find the right test for our hypothesis.
-3. Then, we execute the test.
-4. Finally, we make a decision based on the result.
+ [Image: Hypothesis steps]
+
 
 Concepts in testing: 
 
@@ -23,8 +21,7 @@ Concepts in testing:
 
 * One-Sided Test
 
- [Image: Hypothesis]
 
 
 
-Which error would you say is more serious?
+### Which error would you say is more serious?
