@@ -2,7 +2,8 @@
 
 Confidence intervals provide much more information and are preferred when making inferences.
 
-![Confidence interval ](https://365datascience.com/wp-content/uploads/2018/11/image15.jpg)
+<img src="https://365datascience.com/wp-content/uploads/2018/11/image15.jpg" width="600">
+
 
 ### Estimators 
 
@@ -23,6 +24,12 @@ Alpha is a value between 0 and 1.
 
 For example, if we want to be 95% confident that the parameter is inside the interval, alpha is 5%.
 
+### Standard Error and CLT 
+
+
+
 ### The Formula
 
+<img src="https://365datascience.com/wp-content/uploads/2018/11/image22.jpg" width="600">
 
+<img src="https://365datascience.com/wp-content/uploads/2018/11/image23.jpg" width="600">
