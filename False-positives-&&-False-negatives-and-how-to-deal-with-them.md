@@ -12,7 +12,7 @@ The concept of the null hypothesis is similar to: innocent until proven guilty. 
 
 In data-driven decision-making, it consists of the following steps:
 
- [Image: Hypothesis steps]
+![Hypothesis steps](https://raw.githubusercontent.com/dearleiii/data_science_101/master/wiki_imgs/hypothesisdecisions.png)
 
 
 Concepts in testing: 
@@ -29,17 +29,22 @@ Concepts in testing:
 ### Q & A
 
 * “Can you provide examples of situations when a false positive has a better outcome than a false negative?” (and vice versa)
+[examples](https://www.quora.com/In-Data-Science-is-it-preferable-to-have-too-many-false-negatives-or-too-many-false-positives)
 
-When you take a pregnancy test, you are asking: “Am I pregnant?”
-In hypothesis testing, however, you have your null hypothesis:
-“I am not pregnant”
-Rejecting the hypothesis gives you a ‘+’ Congratulations! You are pregnant!
-Accepting the hypothesis gives you a ‘–‘ Sorry, better luck next time!
+Statement: The patient has cancer.
 
-Biology determines this one, so no switching I’m afraid. Although tests can malfunction, and false positives do occur; In this case, a false positive would be that little ‘+’ when you are, in fact not pregnant. A false negative, of course, would be the ‘­–‘ when you’ve got a little baby growing inside you.
-This is a good example because the better situation is entirely dependent on your situation!
+False positive: Predicting that a patient has cancer when he does not.
 
-Here is a more clear-cut example.
-Imagine a patient taking an HIV test.
-The null hypothesis is:
-“The patient doesn’t have the HIV virus.”
+False negative: Predicting that a patient does not have cancer when in fact he does.
+
+In this case, False positives are okay. The patient might get an initial shock. However, doctors will later find out that he doesn’t have cancer. This is better than not detecting the cancer in the first place.
+
+Let’s take another use-case of spam-filtering. Your mail service provides like gmail/outlook automatically does this.
+
+Statement: This email is SPAM.
+
+False Positive: Predicting that an email is spam when it’s not.
+
+False Negative: Predicting that an email is not spam (or harmless) when it is.
+
+In this case, False negatives are okay. 
