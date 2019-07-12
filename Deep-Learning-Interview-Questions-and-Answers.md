@@ -61,4 +61,27 @@ Activation functions make the back-propagation possible since the gradients are 
 
     The gradient of the step function reduces it all to zero and improvement of the models doesn’t really happen.
 
-- 
+- Linear Function
+
+    The derivative of a linear function is constant i.e. it does not depend upon the input value x. This means that every time we do a back propagation, the gradient would be the same. And this is a big problem, we are not really improving the error since the gradient is pretty much the same. 
+
+    Now if each layer has a linear transformation, no matter how many layers we have the final output is nothing but a linear transformation of the input. Hence, linear function might be ideal for simple tasks where interpretability is highly desired.
+
+
+- Sigmoid
+
+`f(x)=1/(1+e^-x)`
+
+continuously differentiable. 
+
+    The gradient is very high between the values of -3 and 3 but gets much flatter in other regions. How is this of any use?
+
+    This means that in this range small changes in x would also bring about large changes in the value of Y. So the function essentially tries to push the Y values towards the extremes. This is a very desirable quality when we’re trying to classify the values to a particular class.
+
+    Cons : As we saw previously – the function is pretty flat beyond the +3 and -3 region. This means that once the function falls in that region the gradients become very small. This means that the gradient is approaching to zero and the network is not really learning. 
+
+- Tanh
+
+`tanh(x)=2sigmoid(2x)-1`
+
+`tanh(x)=2/(1+e^(-2x)) -1`
