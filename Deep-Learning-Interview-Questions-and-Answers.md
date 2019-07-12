@@ -1,3 +1,19 @@
+## Epoch vs Batch Size vs Iterations
+
+- One Epoch is when an ENTIRE dataset is passed forward and backward through the neural network only ONCE.
+
+- Since one epoch is too big to feed to the computer at once we divide it in several smaller batches.
+
+- Iterations is the number of batches needed to complete one epoch.
+
+
+## Gradient Descent
+
+    It is an iterative optimization algorithm used in machine learning to find the best results (minima of a curve).
+
+
+
+
 ## Do we require [Feature Extraction in Deep Learning](http://deeplearning.stanford.edu/tutorial/supervised/FeatureExtractionUsingConvolution/)?
 
 Deep neural networks extract feature it self using its Convolution kernels.
