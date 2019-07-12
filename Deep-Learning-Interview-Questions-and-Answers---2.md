@@ -28,6 +28,7 @@
 
 ## Differentiability and continuity
 
+<img src="https://raw.githubusercontent.com/dearleiii/data_science_101/master/wiki_imgs/differentiable.png" width="500" >
 
 
 ## Handling overfitting in deep learning models
@@ -41,4 +42,3 @@
 - Use Dropout layers, which will randomly remove certain features by setting them to zero
     
     Set output features of a layer to zero.
-
