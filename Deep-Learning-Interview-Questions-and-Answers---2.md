@@ -19,11 +19,10 @@
    
    The training can be bit more independent of the previous layer. 
 
-<img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/kth_bit_set.png" width="300" >
+<img src="https://raw.githubusercontent.com/dearleiii/data_science_101/master/wiki_imgs/batchnorm.png" width="500" >
 
    Theory: 
 
    To increase the stability of a neural network, batch normalization normalizes the output of a previous activation layer by subtracting the batch mean and dividing by the batch standard deviation.
-
 
 
