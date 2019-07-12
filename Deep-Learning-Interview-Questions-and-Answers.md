@@ -82,6 +82,23 @@ continuously differentiable.
 
 - Tanh
 
-`tanh(x)=2sigmoid(2x)-1`
+    `tanh(x)=2sigmoid(2x)-1`
 
-`tanh(x)=2/(1+e^(-2x)) -1`
+    `tanh(x)=2/(1+e^(-2x)) -1`
+
+    - Cons: gradient vanishing potential 
+
+- ReLU
+
+    `f(x)=max(0,x)`
+
+    This means that at a time only a few neurons are activated making the network sparse making it efficient and easy for computation.
+
+    Cons: which means for activations in negative side of the graph, the gradient is zero and the weights are not updated during back propagation. This can create dead neurons which never get activated.
+
+
+- Leaky ReLU
+
+    `f(x)= ax, x<0
+
+    = x, x>=0`
