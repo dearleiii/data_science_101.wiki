@@ -23,3 +23,22 @@ You should consider using a network that was trained on a large dataset (ImageNe
 
      [Unsupervised, probabilistic, generative model with entirely undirected connections between different layers](https://medium.com/datadriveninvestor/deep-learning-deep-boltzmann-machine-dbm-e3253bb95d0f). 
 
+
+## Layer types
+
+- Dense Layer / Fully connected
+
+    Dense/fully connected layer:** A linear operation** on the layer’s input vector.
+
+    Every input is connected to every output by a weight (so there are `n_inputs * n_outputs weights` - which can be a lot!). Generally followed by a non-linear activation function
+
+- Convolutional
+
+    A layer that consists of a set of “filters”. The filters take a subset of the input data at a time, but are applied across the full input (by sweeping over the input). The operations performed by this layer are still linear/matrix multiplications, but they go through an activation function at the output, which is usually a non-linear operation.
+
+- Normalisation
+
+    Used at the input for feature scaling, and in batch normalisation at hidden layers. Scale the input so that the output has near to a zero mean and unit standard deviation, to allow for faster and more resilient training. 
+
+
+## Activation Functions 
