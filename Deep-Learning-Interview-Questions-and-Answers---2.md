@@ -42,3 +42,7 @@
 - Use Dropout layers, which will randomly remove certain features by setting them to zero
     
     Set output features of a layer to zero.
+
+
+## Vanish gradient 
+
