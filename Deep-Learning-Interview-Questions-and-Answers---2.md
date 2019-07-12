@@ -26,3 +26,19 @@
    To increase the stability of a neural network, batch normalization normalizes the output of a previous activation layer by subtracting the batch mean and dividing by the batch standard deviation.
 
 
+## Differentiability and continuity
+
+
+
+## Handling overfitting in deep learning models
+
+- The best option is to get more training data
+
+- Reduce the network’s capacity by removing layers or reducing the number of elements in the hidden layers
+
+- Apply regularization, which comes down to adding a cost to the loss function for large weights
+
+- Use Dropout layers, which will randomly remove certain features by setting them to zero
+    
+    Set output features of a layer to zero.
+
