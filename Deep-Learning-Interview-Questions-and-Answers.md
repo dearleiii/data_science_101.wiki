@@ -41,7 +41,7 @@ You should consider using a network that was trained on a large dataset (ImageNe
     Used at the input for feature scaling, and in batch normalisation at hidden layers. Scale the input so that the output has near to a zero mean and unit standard deviation, to allow for faster and more resilient training. 
 
 
-## Activation Functions 
+## [Activation functions](https://www.analyticsvidhya.com/blog/2017/10/fundamentals-deep-learning-activation-functions-when-to-use-them/)
 
 Activation functions are an extremely important feature of the artificial neural networks. They basically decide whether a neuron should be activated or not. Whether the information that the neuron is receiving is relevant for the given information or should it be ignored.
 
