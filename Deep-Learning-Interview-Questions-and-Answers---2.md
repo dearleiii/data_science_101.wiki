@@ -46,3 +46,6 @@
 
 ## Vanish gradient 
 
+## Types of Optimizers
+
+
