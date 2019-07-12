@@ -42,3 +42,23 @@ You should consider using a network that was trained on a large dataset (ImageNe
 
 
 ## Activation Functions 
+
+Activation functions are an extremely important feature of the artificial neural networks. They basically decide whether a neuron should be activated or not. Whether the information that the neuron is receiving is relevant for the given information or should it be ignored.
+
+`Y = Activation(sum(weight * input) + bias)`
+
+If we do not have the activation function the weights and bias would simply do a linear transformation. A linear equation is simple to solve but is limited in its capacity to solve complex problems. A neural network without an activation function is essentially just a linear regression model. The activation function does the non-linear transformation to the input making it capable to learn and perform more complex tasks. 
+
+Activation functions make the back-propagation possible since the gradients are supplied along with the error to update the weights and biases. Without the differentiable non linear function, this would not be possible.
+
+- Binary Step Function: 
+    
+    `f(x) = 1, x>=0`
+
+    `f '(x) = 0, for all x`
+
+    When creating a binary classifier/ more theoretical than practical since in most cases we would be classifying the data into multiple classes than just a single class. The step function would not be able to do that.
+
+    The gradient of the step function reduces it all to zero and improvement of the models doesn’t really happen.
+
+- 
